@@ -1,0 +1,14 @@
+Ser um programador pragmático compartilha de muitas características a seguir:
+
+- Adoção antecipada/adaptação rápida. Você tem um faro para tecnologias e técnicas e gosta de testar coisas. Quando obtém algo novo, consegue entender rapidamente e integrá-lo ao resto de seus conhecimentos. Sua confiança nasce da experiência.
+
+- Inquisitivo. Você tende a fazer perguntas. Isso é interessante – como o fez? Essa biblioteca lhe traz problemas? O que é esse BeOS do qual ouvi falar? Como os links simbólicos são implementados? Não deixa passar pequenos detalhes, já que eles podem afetar alguma tomada de decisão daqui a alguns anos.
+
+- Pensador crítico. Raramente você aceita as coisas como lhe são passadas sem antes constatar os fatos. Quando colegas dizem“porque é assim que é feito” ou um fornecedor promete a solução para todos os seus problemas, você fareja um desafio.
+
+- Realista. Você tenta entender a natureza subjacente de cada problema que enfrenta. Esse realismo lhe dá uma boa percepção do  nível de dificuldade das tarefas e quanto tempo elas levarão. Chegar sozinho à conclusão de que um processo deve ser difícil ou levará algum tempo para ser concluído lhe dá motivação para continuar tentando.
+
+- Pau para toda obra. Você se esforça para conhecer um amplo conjunto de tecnologias e ambientes e tenta ficar a par de novos  desenvolvimentos. Embora sua função atual possa exigir que você seja um especialista, sempre é possível migrar para novas áreas e desafios.
+
+
+Empenhe-se diariamente em aprimorar as habilidades que você possui e em adicionar novas ferramentas às que já usa.

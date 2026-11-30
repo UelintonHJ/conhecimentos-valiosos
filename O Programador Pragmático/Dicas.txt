@@ -1,0 +1,14 @@
+DICA 1
+Preocupe-se com seu trabalho
+
+É inútil desenvolver software a menos que você se preocupe em fazê-lo 
+bem.
+
+---
+
+DICA 2
+Reflita sobre seu trabalho
+
+Se desafie a refletir sobre o que está fazendo no momento em que estiver fazendo. Não se trata de uma auditoria das práticas atuais feitas apenas uma vez -  trata-se de uma avaliação crítica constante de cada decisão que você tomar, todo dia e em cada desenvolvimento. Nunca ligue o piloto automático. Reflita constantemente, criticando seu trabalho em tempo real. O antigo lema da IBM, PENSE! (THINK!), é o mantra do programador pragmático.
+
+---
