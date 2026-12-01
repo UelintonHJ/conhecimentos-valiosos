@@ -1,0 +1,36 @@
+Adoção antecipada/adaptação rápida. Você tem um faro para tecnologias e técnicas e gosta de testar coisas. Quando obtém algo novo, consegue entender rapidamente e integrá-lo ao resto de seus conhecimentos. Sua confiança nasce da experiência.
+
+
+Inquisitivo. Você tende a fazer perguntas. Isso é interessante – como o fez? Essa biblioteca lhe traz problemas? O que é esse BeOS do qual ouvi falar? Como os links simbólicos são implementados? Não deixa passar pequenos detalhes, já que eles podem afetar alguma tomada de decisão daqui a alguns anos.
+
+
+Pensador crítico. Raramente você aceita as coisas como lhe são passadas sem antes constatar os fatos. Quando colegas dizem“porque é assim que é feito” ou um fornecedor promete a solução para todos os seus problemas, você fareja um desafio.
+
+
+Empenhe-se diariamente em aprimorar as habilidades que você possui e em adicionar novas ferramentas às que já usa.
+
+
+Para ser bem-sucedido em sua carreira, você deve gerenciar sua carteira de conhecimentos usando essas mesmas diretrizes.
+
+- Invista regularmente. Como nos investimentos financeiros, você deve investir em sua carteira de conhecimentos regularmente. Mesmo se for apenas um pequeno montante, o hábito é tão importante quanto as somas.
+
+- Diversifique. Quanto mais coisas diferentes você souber, mais valor terá. Como diretriz básica, você tem de conhecer os prós e contras da tecnologia específica com a qual está trabalhando atualmente. Mas não pare aí. A face da computação muda rapidamente – a tecnologia moderna de hoje pode muito bem ser quase inútil (ou pelo menos ter uma demanda menor) amanhã. Quanto mais tecnologias você conhecer, melhor conseguirá se adaptar à mudança.
+
+- Gerencie o risco. A tecnologia se estende por um espectro de padrões que vai do arriscado e de alto retorno ao de baixo risco e baixo retorno. Não é uma boa ideia investir todo o seu dinheiro em ações de alto risco que possam cair repentinamente, nem investi-lo conservadoramente e perder possíveis oportunidades. Não arrisque todas as suas apostas técnicas na mesma direção.
+
+- Compre barato, venda caro. Reexamine e reestruture. Aprender uma tecnologia emergente antes dela se tornar popular pode ser tão difícil quanto encontrar uma ação em baixa, mas os lucros podem ser igualmente recompensadores. Aprender Java quando a linguagem surgiu pode ter sido arriscado, mas foi generosamente recompensador para os que a adotaram no início e hoje são os melhores nessa área.
+
+- Reexamine e reestruture. Aprender uma tecnologia emergente antes dela se tornar popular pode ser tão difícil quanto encontrar uma ação em baixa, mas os lucros podem ser igualmente recompensadores. Aprender Java quando a linguagem surgiu pode ter sido arriscado, mas foi generosamente recompensador para os que a adotaram no início e hoje são os melhores nessa área. Essa é uma indústria muito dinâmica. Aquela tecnologia moderna que você começou a estudar no mês passado pode já ser ultrapassada. Você pode ter de rever uma tecnologia de banco de dados que não usa há algum tempo. Ou talvez esteja mais apto para aquela nova oferta de trabalho se aprender essa outra linguagem...
+
+
+É importante continuar a investir. Uma vez que você se sentir confortável com alguma linguagem ou tecnologia nova, não pare. Aprenda outra.
+
+
+A aplicação ampla de ideias é importante; tente aplicar as lições que aprendeu a seu projeto atual. Mesmo se seu projeto não usar essa tecnologia, talvez você possa retirar algumas ideias dela.
+
+
+Suponhamos que você estivesse lendo avidamente, conhecesse todos os desenvolvimentos recentes em sua área (o que não é fácil) e alguém lhe fizesse uma pergunta. Você não tem a mínima ideia de qual seja a resposta e admite isso francamente.
+
+Não deixe parar por aí. Assuma como um desafio pessoal encontrar a resposta. Pergunte a um especialista (se não houver um especialista em sua empresa, você deve encontrar um na Internet: consulte a caixa da próxima página). Procure na Web. Vá a biblioteca.
+
+Se não conseguir encontrar a resposta sozinho, descubra quem pode encontrá-la. Não deixe sem resposta. Conversar com outras pessoas o ajudará a construir sua rede pessoal e você pode se surpreender encontrando soluções para problemas totalmente diferentes ao fazer isso. E aquela antiga carteira de conhecimentos vai melhorar cada vez mais...

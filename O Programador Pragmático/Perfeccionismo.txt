@@ -1,0 +1,1 @@
+Não estrague um programa que funciona perfeitamente enfeitando e aprimorando-o excessivamente. Passe adiante e deixe que seu código fale um pouco por si próprio. Ele pode não ter ficado perfeito. Não se preocupe: nunca teria ficado perfeito.

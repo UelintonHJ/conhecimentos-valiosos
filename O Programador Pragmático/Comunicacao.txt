@@ -1,0 +1,41 @@
+Você pode estar em uma situação em que sabe exatamente o que precisa ser feito e como fazê-lo. O sistema inteiro simplesmente se descortina à sua frente – você sabe que ele está correto. Mas peça permissão para realizá-lo integralmente e enfrentará atrasos e olhares vagos. As pessoas formarão comitês, orçamentos precisarão de aprovação e as coisas se complicarão. Todos protegerão seus recursos. Às vezes, isso é chamado de “fadiga inicial”. É hora de usar as pedras. Planeje o que você pode pedir. Desenvolva isso bem. Quando terminar, mostre o que obteve às pessoas e deixe que se admirem. Então diga “é claro que ficaria melhor se adicionássemos...”. Finja que não é importante. Sente-se e espere elas começarem a pedir que adicione a funcionalidade que você queria desde o início. As pessoas acham mais fácil se associar a algo que vem obtendo êxito. Mostre a elas um vislumbre do futuro e fará com que colaborem.
+
+
+Planeje o que quer dizer. Faça um rascunho. Então, pergunte a si próprio “Isso representa o que estou tentando dizer?”. Aperfeiçoe até que represente.
+
+Essa abordagem não é aplicável apenas à redação de documentos. Quando você tiver de comparecer a uma reunião importante ou fazer uma chamada telefônica para um grande cliente, anote as ideias que deseja comunicar e esboce algumas estratégias para transmiti-las.
+
+
+Digamos que você quisesse sugerir um sistema baseado na Web para permitir que seus usuários finais enviassem relatórios de erros. Pode apresentar esse sistema de muitas maneiras, dependendo de seu público-alvo. Os usuários finais apreciarão poder enviar relatórios de erros 24 horas por dia sem esperar no telefone. Seu departamento de marketing poderá usar esse fato para aumentar as vendas. Os gerentes do departamento de suporte terão duas razões para ficarem satisfeitos: uma equipe menor será necessária e o relato de problemas será automatizado. Para concluir, os desenvolvedores podem gostar de adquirir experiência em tecnologias cliente-servidor baseadas na Web e em um novo mecanismo de banco de dados. Tentando convencer apropriadamente cada grupo, você fará com que todos fiquem entusiasmados com seu projeto.
+
+
+Como parte da compreensão do que seu público-alvo precisa ouvir, você precisa descobrir quais são suas prioridades. Aborde um gerente que acabou de ter problemas com seu chefe porque algum código-fonte foi perdido e terá um ouvinte mais receptivo para suas ideias sobre repositórios de códigos-fonte. Torne o que você está dizendo relevante quanto ao momento, assim quanto ao conteúdo. Às vezes, só precisamos da pergunta “Esse é um bom momento para falarmos sobre...?”
+
+
+O acróstico ASTUTO – conhecendo um público-alvo.
+            O que você quer que eles Aprendam?
+                              Qual é Seu interesse no que você tem a dizer?
+                                 Seu Trabalho tem que nível de sofisticação?
+          Que nível de detalhes eles Usam?
+                  Quem você quer que Tenha a posse da informação?
+         Como você pode motivá-los a Ouvi-lo?
+
+
+Adapte o estilo de sua fala para atender seu público-alvo. Algumas pessoas preferem um resumo formal do tipo “apenas os fatos”. Outras gostam de uma longa e variada conversa antes do assunto ser abordado. Quando se trata de redigir documentos, algumas pessoas gostam de receber grandes relatórios encadernados, enquanto outras esperam um simples memorando ou email. Se tiver dúvidas, pergunte.Lembre-se, no entanto, de que você é uma das partes do esforço de comunicação. Se alguém lhe disser que precisa apenas de um parágrafo com a descrição de algo e você não vislumbrar nenhum meio de fazê-lo a não ser em várias páginas, diga isso. Não esqueça, esse tipo de feedback também é uma forma de se comunicar.
+
+
+Hoje em dia, não há desculpas para a produção de documentos impressos com aparência inadequada. Os editores de texto modernos (com sistemas de layout como o  e o troff) podem produzir um resultado surpreendente. Você só tem de aprender alguns comandos básicos. Se seu editor de texto der suporte a folhas de estilo, use-as (sua empresa já pode ter definido folhas de estilo que você possa usar). Aprenda como definir cabeçalhos e rodapés de página. Examine os exemplos de documentos incluídos em seu pacote para ter ideias de estilo e layout. Verifique a ortografia, primeiro automaticamente e depois manualmente. Afinal, há erros de ortografia que o “verifica dor” não consegue pegar.
+
+
+Somos da opinião de que os documentos que produzimos acabam sendo menos importantes do que o processo pelo qual passamos para produzi-los. Se possível, envolva seus leitores enviando esboços iniciais de seu documento. Peça seu feedback e aguce seu intelecto. Você construirá uma boa relação de trabalho e provavelmente produzirá um documento melhor ao fazer isso.
+
+
+Há uma técnica que você deve usar se quiser que as pessoas o escutem: escute-as. Mesmo se estiver em uma situação em que tiver todas as informações, mesmo no caso de uma reunião formal em que estiver de pé em frente a 20 engravatados – se não escutá-los, eles não o escutarão.
+
+Encoraje as pessoas a falar fazendo perguntas ou as faça repetir resumidamente o que disse a elas. Transforme a reunião em um diálogo e obterá um resultado mais efetivo. Talvez possa até aprender algo.
+
+
+Quando fazemos uma pergunta a uma pessoa, achamos que ela é indelicada quando não responde. Mas com que frequência você não responde às pessoas quando lhe enviam um email ou memorando pedindo informações ou solicitando que algo seja feito? Na correria do dia a dia, é fácil esquecer. Responda sempre a emails e correios de voz, mesmo se a resposta for simplesmente “Retornarei uma resposta depois”. Manter as pessoas informadas faz com que elas não se importem tanto com o deslize ocasional e não se sintam esquecidas.
+
+
+A menos que você trabalhe sozinho, tem de se comunicar. Quanto mais eficaz a comunicação, mais influente você será.
