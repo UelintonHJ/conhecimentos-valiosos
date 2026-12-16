@@ -1,0 +1,111 @@
+2 ENTROPIA DE SOFTWARE
+
+Embora o desenvolvimento de software esteja imune a quase todas as leis 
+da física, a entropia nos afeta muito. Entropia é um termo da física que 
+se refere ao nível de “desordem” em um sistema. Infelizmente, as leis da 
+termodinâmica garantem que a entropia no universo tende em direção ao 
+máximo. Quando a desordem aumenta no software, os programadores 
+chamam isso de “deterioração de software”.
+
+Há muitos fatores que podem contribuir para a deterioração de software. 
+O mais importante parece ser a psicologia, ou cultura, em ação em um 
+projeto. Mesmo se você for uma equipe de uma pessoa, a psicologia que 
+envolve seu projeto pode ser algo muito delicado. Mesmo se um projeto 
+tiver grandes planos elaborados e as melhores pessoas, ele ainda pode 
+vivenciar a ruína e a decadência durante seu tempo de vida. No entanto, 
+há outros projetos que, apesar das enormes dificuldades e constantes re
+trocessos, combatem com sucesso a tendência natural em direção à desor
+dem e conseguem se sair muito bem.
+
+O que causa a diferença?
+
+Em cidades do interior, alguns prédios são belos e limpos, enquanto ou
+tros são estruturas deterioradas. Por quê? Pesquisadores da área criminal 
+e de decadência urbana descobriram um fascinante mecanismo aciona
+dor, um mecanismo que torna muito rapidamente um prédio limpo, in
+tacto e habitado em uma construção quebrada e abandonada: uma janela 
+quebrada [WK82].
+
+Uma janela quebrada, deixada sem reparos por qualquer período de tem
+po significativo, faz brotar nos moradores do prédio uma sensação de 
+abandono – uma sensação de que os responsáveis não se preocupam com 
+o prédio. Portanto, outra janela é quebrada. As pessoas começam a acu
+mular lixo na área externa. Surgem grafites. Danos estruturais graves co
+meçam a aparecer. Em um período de tempo relativamente curto, o prédio 
+fica danificado demais para o proprietário querer consertá-lo e a sensação 
+de abandono se torna realidade.
+
+A “Teoria da Janela Quebrada” inspirou os departamentos de polícia de 
+Nova York e outras cidades grandes a atacar os problemas menores para 
+evitar os maiores. Funciona: ficar atento a janelas quebradas, grafites e 
+outras pequenas infrações reduziu o alto índice criminal.
+
+DICA 4
+Não tolere janelas quebradas
+
+Não deixe “janelas quebradas” (projetos insatisfatórios, decisões erra
+das ou código inadequado) sem reparos. Conserte cada uma assim que 
+for descoberta. Se não houver tempo suficiente para consertá-la apro
+priadamente, feche-a com tábuas. Talvez você possa desativar com co
+mentários o código inadequado, exibir uma mensagem “Não Implemen
+tado” ou substituí-lo por dados fictícios. Tome alguma medida para 
+impedir um dano maior e mostrar que você está com a situação sob 
+controle.
+
+Vimos sistemas elegantes e funcionais se deteriorarem rapidamente quan
+do as janelas começaram a quebrar. Há outros fatores que podem contri
+buir para a deterioração de software e mencionaremos alguns deles em 
+outras seções, mas a negligência acelera mais a deterioração do que qual
+quer outro fator.
+
+Você deve estar pensando que ninguém tem tempo para sair reparando 
+todas as janelas quebradas de um projeto. Se continuar pensando assim, 
+é melhor planejar a compra de uma caçamba ou mudar para outra vizi
+nhança. Não deixe a entropia vencer.
+
+Apagando incêndios
+
+Por outro lado, há a história de um conhecido de Andy obscenamente rico. 
+Sua casa era imaculada, bela, cheia de relíquias de valor inestimável, obje
+tos de arte e assim por diante. Um dia, uma tapeçaria pendurada próxima 
+da lareira de sua sala de estar pegou fogo. O corpo de bombeiros se apres
+sou para salvar o dia – e sua casa. Mas antes de arrastarem suas manguei
+ras grandes e sujas para dentro da casa, eles pararam – com o fogo ainda 
+enfurecido – para desenrolar uma esteira entre a porta da frente e o ponto 
+de origem do fogo.
+
+Eles não queriam estragar o carpete.
+
+Um caso bastante extremo, claro, mas é assim que deve ser com o soft
+ware. Uma janela quebrada – um trecho de código mal projetado, uma 
+decisão insatisfatória da gerência com a qual a equipe tiver de conviver 
+durante a existência do projeto – é o que falta para começar o declínio. 
+Se você perceber que está trabalhando em um projeto com algumas ja
+nelas quebradas, não vai ser difícil começar a pensar da forma padrão 
+“Todo o resto desse código está perdido. Vou me resignar e segui-lo”. 
+Não importa se o projeto vinha se saindo bem até esse ponto. Na ex
+periência original que levou à “Teoria da Janela Quebrada”, um carro 
+abandonado permaneceu uma semana intocado. Mas quando apenas 
+uma janela foi quebrada, o carro foi destruído e virado de cabeça para 
+baixo em horas.
+
+Da mesma forma, se você perceber que está em uma equipe e em um projeto 
+no qual o código se encontra em estado imaculadamente adequado – escrito 
+apropriadamente, bem projetado e elegante – provavelmente vai tomar um 
+cuidado especial para não danificá-lo, assim como os bombeiros. Mesmo se 
+houver um incêndio ocorrendo (prazo, data de lançamento, demonstração 
+para clientes), você não vai querer ser o primeiro a causar danos.
+
+As seções relacionadas são:
+• Sopa de pedras e sapos cozidos, página 29
+• Refatoração, página 206
+• Equipes pragmáticas, página 246
+
+Desafios
+• Ajude a fortalecer sua equipe examinando as “vizinhanças” de seu 
+ambiente de computação. Selecione duas ou três “janelas quebra
+das” e discuta com seus colegas quais são os problemas e o que 
+poderia ser feito para resolvê-los.
+• Você consegue identificar quando uma janela foi quebrada? Qual é 
+sua reação? Se isso foi resultado da decisão de alguém, ou de uma 
+imposição da gerência, o que você pode fazer?
