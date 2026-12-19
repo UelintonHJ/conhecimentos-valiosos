@@ -1,0 +1,256 @@
+ 5 SUA CARTEIRA DE CONHECIMENTOS
+
+ Um investimento em conhecimento sempre paga os melhores juros.
+Benjamin Franklin
+
+Ah, o bom e velho Ben Franklin – não deixa passar um bom sermão. 
+Por que deixaria? Se Deus ajuda quem cedo madruga, então, se acor
+darmos cedo seremos programadores melhores – certo? O pássaro ma
+drugador pode capturar a minhoca, mas, e no caso da minhoca madru
+gadora?
+
+Nesse caso, no entanto, Ben acerta em cheio. Seu conhecimento e sua ex
+periência são seus bens profissionais mais importantes.
+
+Infelizmente, eles são bens expiráveis.³ Seu conhecimento fica desatuali
+zado à medida que novas técnicas, linguagens e ambientes são desenvol
+vidos. As forças inconstantes do mercado podem tornar sua experiência 
+obsoleta ou irrelevante. Dada a velocidade com a qual os anos passam na 
+Web, isso pode ocorrer muito rápido.
+
+À medida que o valor de seus conhecimentos diminui, o mesmo aconte
+ce com seu valor para sua empresa ou cliente. Queremos evitar que isso 
+ocorra.
+
+³ Um bem expirável é algo cujo valor diminui com o tempo. Exemplos incluem um depósito cheio de 
+bananas e um ingresso para um jogo de futebol.
+
+Sua carteira de conhecimentos
+
+Gostamos de considerar todos os fatos que os programadores sabem so
+bre computação, as áreas de aplicação em que trabalham e toda a sua 
+experiência como suas Carteiras de Conhecimentos. O gerenciamento de 
+uma carteira de conhecimentos é muito semelhante ao gerenciamento de 
+uma carteira de investimentos:
+
+1. Investidores sérios investem regularmente – como um hábito.
+2. A diversificação é a chave para o sucesso a longo prazo.
+3. Investidores astutos têm uma carteira equilibrada com investimen
+tos conservadores e investimentos de alto risco e remuneração.
+4. Os investidores tentam comprar barato e vender caro para obter o 
+máximo em retorno.
+5. As carteiras devem ser reexaminadas e reestruturadas periodica
+mente.
+
+Para ser bem-sucedido em sua carreira, você deve gerenciar sua carteira 
+de conhecimentos usando essas mesmas diretrizes.
+
+Construindo sua carteira
+
+- Invista regularmente. 
+Como nos investimentos financeiros, você 
+deve investir em sua carteira de conhecimentos regularmente. Mes
+mo se for apenas um pequeno montante, o hábito é tão importante 
+quanto as somas. Alguns exemplos de objetivos serão listados na 
+próxima seção.
+
+- Diversifique. 
+Quanto mais coisas diferentes você souber, mais valor 
+terá. Como diretriz básica, você tem de conhecer os prós e contras 
+da tecnologia específica com a qual está trabalhando atualmente. 
+Mas não pare aí. A face da computação muda rapidamente – a tec
+nologia moderna de hoje pode muito bem ser quase inútil (ou pelo 
+menos ter uma demanda menor) amanhã. Quanto mais tecnologias 
+você conhecer, melhor conseguirá se adaptar à mudança.
+
+- Gerencie o risco.
+A tecnologia se estende por um espectro de pa
+drões que vai do arriscado e de alto retorno ao de baixo risco e baixo 
+retorno. Não é uma boa ideia investir todo o seu dinheiro em ações 
+de alto risco que possam cair repentinamente, nem investi-lo conser
+vadoramente e perder possíveis oportunidades. Não arrisque todas 
+as suas apostas técnicas na mesma direção.
+
+- Compre barato, venda caro. 
+Aprender uma tecnologia emergente 
+antes dela se tornar popular pode ser tão difícil quanto encontrar 
+uma ação em baixa, mas os lucros podem ser igualmente recompen
+sadores. Aprender Java quando a linguagem surgiu pode ter sido ar
+riscado, mas foi generosamente recompensador para os que a adota
+ram no início e hoje são os melhores nessa área.
+
+- Reexamine e reestruture. 
+Essa é uma indústria muito dinâmica. 
+Aquela tecnologia moderna que você começou a estudar no mês pas
+sado pode já ser ultrapassada. Você pode ter de rever uma tecnologia 
+de banco de dados que não usa há algum tempo. Ou talvez esteja 
+mais apto para aquela nova oferta de trabalho se aprender essa ou
+tra linguagem...
+
+De todas essas diretrizes, a mais importante é a mais simples de seguir:
+
+DICA 8
+Invista regularmente em sua carteira de conhecimentos
+
+Objetivos
+
+Agora que você tem algumas diretrizes sobre o que e quando adicionar à 
+sua carteira de conhecimentos, qual a melhor maneira de adquirir o capi
+tal intelectual com o qual a construirá? Aqui estão algumas sugestões.
+
+- Aprenda pelo menos uma nova linguagem todo ano. 
+Diferentes linguagens resolvem os mesmos problemas de diferentes manei
+ras. Aprendendo várias abordagens diferentes, você vai ajudar a 
+expandir seu raciocínio e a evitar a estagnação. Adicionalmente, 
+aprender muitas linguagens é bem mais fácil hoje em dia, graças à 
+quantidade de software livremente disponível na Internet (consulte 
+a página 289).
+
+- Leia um livro técnico a cada trimestre. 
+As livrarias estão cheias de livros técnicos sobre tópicos interessantes relacionados a seu 
+projeto atual. Uma vez que adquirir o hábito, leia um livro por 
+mês. Após dominar as tecnologias que está usando atualmente, 
+diversifique e estude algumas que não estejam relacionadas ao seu 
+projeto.
+
+- Leia também livros não técnicos. 
+É importante lembrar que computadores são usados por pessoas – pessoas cujas necessidades você 
+está tentando atender. Não esqueça o lado humano da equação.
+
+- Tenha aulas. 
+Procure cursos interessantes no colégio ou univer
+sidade de sua comunidade ou talvez na próxima feira que vier à 
+cidade.
+
+- Participe de grupos de usuários locais. 
+Não vá e escute apenas, mas participe ativamente. O isolamento pode ser fatal para sua car
+reira. Descubra em que as pessoas estão trabalhando fora de sua 
+empresa.
+
+- Experimente ambientes diferentes. 
+Se só trabalhou no Windows, teste o Unix em casa (o Linux disponível gratuitamente é prefei
+to para isso). Se só usou makefiles e um editor, teste um IDE e 
+vice-versa.
+
+- Mantenha-se informado. 
+Assine revistas do ramo e outros periódicos (consulte a página 284 para ver sugestões). Selecione algumas 
+que abordem tecnologias diferentes da de seu projeto atual.
+
+- Mantenha-se conectado. 
+Quer saber os prós e contras de uma nova linguagem ou outra tecnologia? Os grupos de notícias são uma ótima 
+maneira de descobrir que experiências as pessoas estão fazendo, o 
+jargão específico que elas usam e assim por diante. Navegue na Web 
+procurando artigos, sites comerciais e qualquer outra fonte de infor
+mação que possa encontrar.
+
+É importante continuar a investir. Uma vez que você se sentir confortável 
+com alguma linguagem ou tecnologia nova, não pare. Aprenda outra.
+
+Não importa se você vai usar alguma dessas tecnologias em um projeto ou 
+se vai colocá-las em seu currículo. O processo de aprendizado expandirá 
+seu raciocínio, tornando-o aberto a novas possibilidades e novas maneiras 
+de fazer as coisas. A aplicação ampla de ideias é importante; tente aplicar 
+as lições que aprendeu a seu projeto atual. Mesmo se seu projeto não usar 
+essa tecnologia, talvez você possa retirar algumas ideias dela. Familiarize
+se com a orientação a objetos, por exemplo, e escreverá programas em C 
+diferentemente.
+
+Oportunidades de aprendizado
+
+Suponhamos que você estivesse lendo avidamente, conhecesse todos os 
+desenvolvimentos recentes em sua área (o que não é fácil) e alguém lhe 
+fizesse uma pergunta. Você não tem a mínima ideia de qual seja a resposta 
+e admite isso francamente.
+
+Não deixe parar por aí. Assuma como um desafio pessoal encontrar a res
+posta. Pergunte a um especialista (se não houver um especialista em sua
+empresa, você deve encontrar um na Internet: consulte a caixa da próxima 
+página). Procure na Web. Vá a biblioteca.4
+
+Se não conseguir encontrar a resposta sozinho, descubra quem pode en
+contrá-la. Não deixe sem resposta. Conversar com outras pessoas o ajuda
+rá a construir sua rede pessoal e você pode se surpreender encontrando 
+soluções para problemas totalmente diferentes ao fazer isso. E aquela an
+tiga carteira de conhecimentos vai melhorar cada vez mais...
+
+Todas essas leituras e pesquisas tomam tempo e ele já é curto. Portanto, 
+você precisa planejar antecipadamente. Tenha sempre algo para ler em 
+um momento que seria improdutivo. O tempo gasto na espera em con
+sultórios médicos e odontológicos pode ser uma grande oportunidade de 
+atualizar sua leitura – mas leve sua própria revista ou pode acabar folhe
+ando páginas amassadas de um artigo de 1973 sobre Papua Nova Guiné.
+
+Pensamento crítico
+
+A última coisa importante é pensar criticamente sobre o que você lê e 
+ouve. Você precisa assegurar que o conhecimento de sua carteira seja exa
+to sem ser influenciado por propagandas de fornecedores ou da mídia. 
+Cuidado com os fanáticos que insistem que seu dogma fornece a única 
+resposta – ela pode ou não ser aplicável a você e seu projeto.
+
+Nunca subestime o poder do comércio. Só porque um mecanismo de busca 
+na Web lista um resultado antes não significa que essa seja a melhor solu
+ção; o provedor de conteúdo pode ter pago para aparecer primeiro. E só 
+porque uma livraria dá destaque a um livro não significa que esse seja bom 
+ou mesmo popular; eles podem ter sido pagos para dar esse destaque.
+
+DICA 9
+Analise criticamente o que você lê e ouve
+
+Infelizmente, há poucas respostas simples. Mas com sua extensa carteira 
+de conhecimentos e aplicando alguma análise crítica à enxurrada de pu
+blicações técnicas que lerá, você conseguirá entender as respostas com
+plexas.
+
+4 Nesta era da Web, muitas pessoas parecem ter esquecido as bibliotecas reais com equipe de atendi
+mento e cheias de material de pesquisa.
+
+O cuidado e a consulta com especialistas
+
+Com a adoção global da Internet, os especialistas se tornaram tão acessíveis 
+quanto nossa tecla Enter. Portanto, como encontrar um e fazê-lo conversar 
+com você?
+
+Conhecemos alguns truques simples.
+
+- Saiba exatamente o que quer perguntar e seja tão específico quanto puder.
+
+- Formule sua pergunta cuidadosa e polidamente. Lembre-se de que 
+está pedindo um favor; não dê a impressão de que está exigindo uma 
+resposta.
+ 
+- Uma vez que tiver formulado sua pergunta, pare e pense novamente na 
+resposta. Selecione algumas palavras-chave e pesquise na Web. Pro
+cure FAQs apropriadas (listas de perguntas frequentes com respostas).
+
+- Decida se quer perguntar pública ou privadamente. Grupos de notícias 
+da Usenet são ótimos pontos de encontro de especialistas em qualquer 
+tópico, mas algumas pessoas tomam cuidado devido à natureza pública 
+desses grupos. Alternativamente, você sempre pode mandar um email 
+direto para o especialista. De uma forma ou de outra, use uma linha de 
+assunto significativa. (“Preciso de ajuda!!!” não é o suficiente.)
+
+- Sente-se e tenha paciência. As pessoas são ocupadas e pode demorar 
+dias para chegar uma resposta específica.
+
+Para concluir, não deixe de agradecer qualquer pessoa que lhe responder. E 
+se encontrar pessoas fazendo perguntas que você pode responder, desempe
+nhe seu papel e participe.
+
+Desafios
+
+Comece a aprender uma nova linguagem nesta semana. Sempre pro
+gramou em C++? Tente Smalltalk [URL 13] ou Squeak [URL 14]. 
+Trabalhando com Java? Tente Eiffel [URL 10] ou TOM [URL 15]. 
+Consulte a página 289 para ver fontes de outros compiladores e am
+bientes gratuitos.
+
+Comece a ler um novo livro (mas termine este primeiro!). Se estiver 
+fazendo implementações e codificações muito detalhadas, leia um 
+livro sobre projeto e arquitetura. Se estiver fazendo projetos de alto 
+nível, leia um livro sobre técnicas de codificação.
+
+Saia e converse sobre tecnologia com pessoas que não estejam envol
+vidas em seu projeto atual ou que não trabalhem para a mesma em
+presa. Converse na lanchonete de sua empresa ou procure colegas 
+entusiastas em uma reunião do grupo de usuários local.

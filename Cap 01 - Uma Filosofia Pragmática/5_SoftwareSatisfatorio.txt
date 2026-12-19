@@ -1,0 +1,106 @@
+ 4 SOFTWARE SATISFATÓRIO
+
+ Buscando o melhor, geralmente prejudicamos o que é bom.
+Rei Lear 1.4
+
+Há uma piada (bem) antiga sobre uma empresa nos Estados Unidos que 
+faz um pedido de 100.000 circuitos integrados a um fabricante japo
+nês. Parte da especificação era a taxa de defeitos: um chip em 10.000. 
+Algumas semanas depois o pedido chegou: uma grande caixa contendo 
+milhares de circuitos integrados e uma pequena contendo apenas 10. 
+Anexado à pequena caixa, via-se um rótulo com os dizeres: “Estes são 
+os defeituosos”.
+
+Se ao menos tivéssemos esse tipo de controle sobre a qualidade. Mas o 
+mundo real não nos permite produzir muita coisa realmente perfeita, prin
+cipalmente software sem erros. O tempo, a tecnologia e o temperamento, 
+tudo isso conspira contra.
+
+No entanto, isso não precisa ser frustrante. Como Ed Yourdon descreveu 
+em um artigo na IEEE Software [You95], você pode se disciplinar para 
+criar software que seja satisfatório – para seus usuários, para quem fizer 
+futuras manutenções, para sua própria paz de espírito. Verá que está sen
+do mais produtivo e que seus usuários estão mais felizes. E pode acabar 
+descobrindo que seus programas são realmente melhores por seu período 
+menor de incubação.
+
+Antes de prosseguir, temos que qualificar o que estamos para dizer. O ter
+mo “satisfatório” não significa código malfeito ou mal produzido. Todos os 
+sistemas devem atender os requisitos de seus usuários para serem bem
+sucedidos. Estamos defendendo que os usuários tenham a oportunidade 
+de participar do processo de decidir quando o que produzimos atingiu o 
+satisfatório.
+
+Envolva seus usuários na tomada de decisões
+
+Normalmente, criamos software para outras pessoas. Com frequência, 
+lembramos de pedir-lhes requisitos². Mas com que frequência você per
+gunta a elas o nível de satisfação que desejam que seu software tenha? Às 
+vezes, não há escolha. Se você estiver trabalhando em marca-passos, no 
+ônibus espacial ou em uma biblioteca de baixo nível que será amplamente 
+disseminada, os requisitos serão mais rigorosos e suas opções mais limi
+tadas. No entanto, se estiver trabalhando em um projeto totalmente novo, 
+terá restrições diferentes. Os profissionais de marketing terão promessas 
+a fazer, os eventuais usuários finais podem ter feito planos com base em 
+um prazo de entrega e sua empresa certamente terá restrições de fluxo de 
+caixa. Seria amador ignorar esses requisitos dos usuários simplesmente 
+para adicionar novos recursos ao programa ou para refinar o código mais 
+uma vez. Não estamos defendendo o pânico: é igualmente amador promo
+ter escalas de tempo impossíveis e cortar ângulos de engenharia básicos 
+para atender um prazo.
+
+² Isso era para ser uma piada!
+
+O escopo e a qualidade do sistema que você vai produzir devem ser espe
+cificados como parte dos requisitos desse sistema.
+
+DICA 7
+Torne a qualidade parte dos requisitos
+
+Com frequência, você se verá em situações em que concessões estarão 
+envolvidas. Surpreendentemente, muitos usuários preferem usar software 
+com algumas arestas pendentes hoje do que esperar um ano pela versão 
+multimídia. Muitos departamentos de TI com orçamentos apertados con
+cordariam. Se você der a seus usuários algo para usarem mais cedo, seu 
+feedback pode levá-lo a uma solução melhor (consulte Projéteis Lumino
+sos, página 70).
+
+Saiba quando parar
+
+Em alguns aspectos, a programação é como a pintura. Você começa com 
+uma tela vazia e certas matérias-primas básicas. Usa uma combinação 
+de ciência, arte e trabalho manual para determinar o que fazer com elas. 
+Esboça uma forma geral, pinta o ambiente subjacente e insere os detalhes. 
+Constantemente, distancia-se com olhar crítico para ver o que fez. De vez 
+em quando, jogará uma tela fora e começará de novo.
+
+Mas os artistas lhe dirão que todo o trabalho árduo estará arruinado se 
+você não souber quando parar. Se você adicionar uma camada após a ou
+tra, um detalhe após o outro, o tópico retratado se perderá na pintura.
+
+Não estrague um programa que funciona perfeitamente enfeitando e apri
+morando-o excessivamente. Passe adiante e deixe que seu código fale um 
+pouco por si próprio. Ele pode não ter ficado perfeito. Não se preocupe: 
+nunca teria ficado perfeito. (No Capítulo 6, página 193, discutiremos filo
+sofias para o desenvolvimento de códigos em um mundo imperfeito).
+
+As seções relacionadas são:
+• Projéteis luminosos, página 70
+• O abismo dos requisitos, página 224
+• Equipes pragmáticas,  página 246
+• Grandes expectativas, página 277
+
+Desafios
+
+• Observe os fabricantes das ferramentas de software e sistemas ope
+racionais que você usa. Consegue encontrar alguma evidência de que 
+essas empresas se sentem confortáveis distribuindo software que 
+elas sabem que não é perfeito? Como usuário, você prefere (1) es
+perar que elas removam todos os erros, (2) ter software complexo 
+e aceitar alguns erros ou (3) optar por software mais simples com 
+menos defeitos?
+
+• Considere o efeito da modularização na distribuição de software. De
+mora mais ou menos tempo obter um software monolítico com a 
+qualidade requerida em comparação com um sistema projetado em 
+módulos? Você consegue identificar exemplos comerciais?
